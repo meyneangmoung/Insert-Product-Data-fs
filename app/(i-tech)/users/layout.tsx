@@ -14,14 +14,15 @@ export default function UserLayout({
           <div className="grid gap-6 lg:grid-cols-[1fr_200px] lg:gap-12 xl:grid-cols-[1fr_240px]">
             <div className="flex flex-col justify-center space-y-4">
               <div className="max-w-2xl space-y-2">
-                <h2 className="text-3xl text-amber-400 font-bold tracking-tighter sm:text-5xl xl:text-5xl/none">
+                <h2 className="text-3xl text-blue-500 font-bold tracking-tighter sm:text-5xl xl:text-5xl/none">
                   Our team
                 </h2>
                 <p className="dark:text-white md:text-xl">
-                  We craft solutions that amplify key characteristics, achieving
-                  a harmonious balance of function and intent. Through careful
-                  analysis and collaborative engagement, our spaces transcend
-                  the conventional.
+                  We shape solutions that elevate the defining qualities of
+                  every project, blending intention with innovation. By
+                  combining strategic insight with collaborative creativity, we
+                  transform ordinary spaces into meaningful experiences that
+                  resonate and inspire.
                 </p>
               </div>
             </div>

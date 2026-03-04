@@ -1,12 +1,13 @@
 import Image from "next/image";
-import homelander from "../../../public/homelander.jpg";
+import programmer from "../../../public/programmer.jpg";
+import it from "zod/v4/locales/it.js";
 export default function AboutUsPage() {
   return (
     <div>
       <section className="min-h-screen  text-white py-16 px-6 flex flex-col md:flex-row items-center justify-between gap-8">
         <div className="w-full md:w-5/12 flex justify-center h-full md:justify-end">
           <Image
-            src={homelander}
+            src={programmer}
             alt="About Me"
             className="w-72 h-96 md:w-80 lg:w-96 object-cover rounded-lg shadow-lg"
           />
@@ -21,19 +22,19 @@ export default function AboutUsPage() {
           </div>
 
           <h2 className="text-3xl md:text-5xl font-bold leading-tight mb-4 pl-10">
-            A Passionate <p className="text-red-500">Software Developer</p>
+            A Passionate <p className="text-green-500">Software Developer</p>
           </h2>
 
           <p className="text-gray-600 dark:text-white mb-6 text-sm md:text-base leading-relaxed max-w-2xl mx-auto md:mx-0">
             I’m{" "}
-            <span className="text-xl font-bold  underline text-amber-400">
-              Taing Sengkim
+            <span className="text-xl font-bold  underline text-blue-500">
+              Moung Meyneang
             </span>
-            , a passionate Software Developer with expertise in Vue.js, Laravel,
-            & modern web technologies. I specialize in building user-friendly
-            applications that solve real-world problems. With a deep
-            understanding of frontend development, state management, and API
-            integration, I can bring your ideas to life.
+            As a Software Developer with expertise in Vue.js and Laravel, I
+            specialize in building full-stack web applications from concept to
+            deployment. I have hands-on experience with frontend state
+            management, backend development, database design, and API
+            integration to ensure smooth and reliable systems.
           </p>
 
           <div className="flex flex-col  sm:flex-row gap-4 justify-center md:justify-start">

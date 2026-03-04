@@ -1,8 +1,8 @@
 import ProductCard from "@/components/i-tech-cards/product-card1";
 import { ProductResponse } from "@/lib/type/product-response";
-import { AwardIcon } from "lucide-react";
-import { title } from "process";
-import React from "react";
+// import { AwardIcon } from "lucide-react";
+// import { title } from "process";
+// import React from "react";
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL;
 
